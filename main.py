@@ -4,11 +4,14 @@
 The brief rewards a one-line excuse for missing a work deadline that
 reads instantly as such, turns in its last few words, could be said
 out loud in an office, wastes no words, and sticks in the memory.
-Version 3, revised: three reminders were set against the deadline,
-and their owner outsmarted every one of them.
+Version 4, revised: the work itself was quick, and the quick final
+check that followed ate the whole weekend.
 """
 
-LINE = "I set three deadline reminders and outsmarted all of them."
+LINE = (
+    "The work took an hour. "
+    "The 'quick final check' took the weekend."
+)
 
 
 def main() -> None:
