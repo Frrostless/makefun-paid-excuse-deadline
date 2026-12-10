@@ -4,11 +4,11 @@
 The brief rewards a one-line excuse for missing a work deadline that
 reads instantly as such, turns in its last few words, could be said
 out loud in an office, wastes no words, and sticks in the memory.
-Version 6, revised: the email was ready at 4:55; one polite
-sentence later, Outlook had scheduled it for tomorrow.
+Version 7, draft: the deck was done by lunch; one more chart
+hunt later, a colleague carried last quarter's numbers in.
 """
 
-LINE = "I had the email ready at 4:55. I added one polite sentence, and Outlook scheduled it for tomorrow."
+LINE = "The deck was done by lunch. I spent the afternoon hunting a better chart, so Priya walked in with last quarter's numbers."
 
 
 def main() -> None:
