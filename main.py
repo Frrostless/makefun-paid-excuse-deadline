@@ -4,11 +4,11 @@
 The brief rewards a one-line excuse for missing a work deadline that
 reads instantly as such, turns in its last few words, could be said
 out loud in an office, wastes no words, and sticks in the memory.
-Version 6, draft: the email was ready at 4:55; one polite sentence
-later, Outlook had scheduled it for tomorrow.
+Version 6, revised: the email was ready at 4:55; one polite
+sentence later, Outlook had scheduled it for tomorrow.
 """
 
-LINE = "I had the email written by 4:55. I added one polite sentence, and Outlook scheduled it for tomorrow."
+LINE = "I had the email ready at 4:55. I added one polite sentence, and Outlook scheduled it for tomorrow."
 
 
 def main() -> None:
