@@ -4,13 +4,10 @@
 The brief rewards a one-line excuse for missing a work deadline that
 reads instantly as such, turns in its last few words, could be said
 out loud in an office, wastes no words, and sticks in the memory.
-Version 4: the work was quick; the quick final check ate the weekend.
+Version 5: the file was punctual; its sender was the loading screen.
 """
 
-LINE = (
-    "The work took an hour. "
-    "The 'quick final check' took the weekend."
-)
+LINE = "The file was ready on time. I was the loading screen."
 
 
 def main() -> None:
