@@ -4,14 +4,11 @@
 The brief rewards a one-line excuse for missing a work deadline that
 reads instantly as such, turns in its last few words, could be said
 out loud in an office, wastes no words, and sticks in the memory.
-Version 2, revised: the link went out on time, the permission never
-did, and everyone was locked out punctually.
+Version 3, revised: three reminders were set against the deadline,
+and their owner outsmarted every one of them.
 """
 
-LINE = (
-    "I sent the link, but not the permission, "
-    "so everyone was locked out on time."
-)
+LINE = "I set three deadline reminders and outsmarted all of them."
 
 
 def main() -> None:
