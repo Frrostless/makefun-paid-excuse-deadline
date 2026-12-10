@@ -4,12 +4,12 @@
 The brief rewards a one-line excuse for missing a work deadline that
 reads instantly as such, turns in its last few words, could be said
 out loud in an office, wastes no words, and sticks in the memory.
-Version 1: the deadline was spent inside its own check-in meeting.
+Version 2: the link went out on time; the permission never did.
 """
 
 LINE = (
-    "I spent the deadline in a meeting "
-    "titled 'Deadline Check-In.'"
+    "I sent the link, but not the permission, "
+    "so everyone was locked out on time."
 )
 
 
