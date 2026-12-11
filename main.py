@@ -4,11 +4,16 @@
 The brief rewards a one-line excuse for missing a work deadline that
 reads instantly as such, turns in its last few words, could be said
 out loud in an office, wastes no words, and sticks in the memory.
-Version 7, revised: the deck was done by lunch; one more
-chart hunt later, a colleague carried last quarter's numbers in.
+Version 8, revised: the deck was finished on Friday; opening it on
+Monday to fix one typo escalated it into 47 slides about fonts.
+Kept verbatim after judge simulation preferred it in both orders
+over the polite-sentence email version.
 """
 
-LINE = "The deck was done by lunch. I spent the afternoon hunting one better chart, so Priya walked in with last quarter's numbers."
+LINE = (
+    "The deck was finished Friday. I opened it Monday to fix one "
+    "typo and watched it become 47 slides about fonts."
+)
 
 
 def main() -> None:
